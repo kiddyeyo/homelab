@@ -2,7 +2,7 @@ services:
   dns1:
     container_name: dns1
     hostname: dns1
-    image: docker.io/technitium/dns-server:15.4.0
+    image: docker.io/technitium/dns-server:15.6.2
     ports:
       - "53443:53443/tcp" # DNS web console (HTTPS)
       - "53:53/udp" # DNS service
@@ -34,7 +34,7 @@ services:
       - net.ipv4.ip_local_port_range=1024 65535
 
   dozzle-agent:
-    image: amir20/dozzle:v10.6.13
+    image: amir20/dozzle:v11.3.5
     container_name: dozzle_agent_tntm
     restart: unless-stopped
     command: agent
